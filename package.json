@@ -1,0 +1,14 @@
+{
+  "name": "nifuji-cos-rental",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Nifuji Cos Rental - Full-Stack Cosplay Rental Management Website",
+  "scripts": {
+    "dev:backend": "npm --prefix backend run dev",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "build:frontend": "npm --prefix frontend run build",
+    "db:init": "npm --prefix backend run db:init",
+    "db:seed": "npm --prefix backend run db:seed",
+    "test:backend": "npm --prefix backend test"
+  }
+}
