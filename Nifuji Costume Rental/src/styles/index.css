@@ -1,0 +1,52 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: 'Plus Jakarta Sans', 'Nunito', sans-serif;
+    background-color: #F8FCFF;
+    color: #34495E;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: 'Quicksand', 'Nunito', sans-serif;
+  }
+}
+
+@layer utilities {
+  .bg-sky-gradient {
+    background: linear-gradient(135deg, #F8FCFF 0%, #D6ECFA 55%, #A9D6F5 100%);
+  }
+
+  .bg-cloud-soft {
+    background: linear-gradient(180deg, #F8FCFF 0%, #EEF7FE 100%);
+  }
+
+  .bg-lavender-sky {
+    background: linear-gradient(135deg, #EAE7F8 0%, #D6ECFA 100%);
+  }
+
+  .glass-nav {
+    background: rgba(248, 252, 255, 0.88);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+  }
+
+  .card-soft {
+    @apply bg-white rounded-3xl border border-baby-blue/80 shadow-soft-blue transition-all duration-300;
+  }
+
+  .card-soft:hover {
+    @apply shadow-card-hover -translate-y-1 border-sky-primary;
+  }
+
+  .btn-primary-sky {
+    @apply inline-flex items-center justify-center gap-2 rounded-full bg-sky-accent hover:bg-sky-deep text-white font-semibold px-6 py-3 shadow-soft-blue transition-all duration-200 hover:-translate-y-0.5 active:translate-y-0;
+  }
+
+  .btn-secondary-sky {
+    @apply inline-flex items-center justify-center gap-2 rounded-full bg-white hover:bg-baby-blue/60 text-dark-navy border-2 border-sky-primary font-semibold px-6 py-3 transition-all duration-200 hover:-translate-y-0.5 active:translate-y-0;
+  }
+}
